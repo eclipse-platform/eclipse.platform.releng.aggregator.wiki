@@ -43,6 +43,11 @@ and trigger new build by clicking "Build with Parameters" action on the
 left side. You will need a build id (like I20220117-1800) and the bug id
 that should describe why the build is unstable.
 
+Note: our I-build uses previously built Eclipse for publishing build. 
+This is done using the I-build composite repository, so we need at least 1 working build in the composite before triggering a build.
+
+When we run "markUnstable" job, that particular build will be removed from composite reducing the number builds available in the composite. One can add new builds to composite using markStable job. Please make sure the composite do not go empty. Sometimes we may want to mark multiple builds as unstable. In those cases we may end up with empty composite. Keep at least 1 build in the repository otherwise I-build script will fail.
+
 ## How to add new tests bundles to run during automated tests
 
 ### Typical test workflow
