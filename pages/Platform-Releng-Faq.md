@@ -198,6 +198,17 @@ Problem happens due offline machine ( the machine that had the JDK) See
 
 -----
 
+### Build failure in SWT fragments or natives
+
+-----
+
+If SWT version changes, but not all SWT fragments are updated, SDK build may fail.
+In that case, synchronizing version across all SWT artifacts is the solution.
+
+Sometimes, native code changes but SWT binaries build fails to build & commit libraries and main SDK build fails to find them.
+In that case one should check what happens with the native build job, and maybe just trigger it again:
+https://ci.eclipse.org/releng/job/eclipse.platform.swt/job/master/
+
 ### Build failure while creating base builder
 
 -----
