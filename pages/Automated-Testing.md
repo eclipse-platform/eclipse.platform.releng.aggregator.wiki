@@ -79,7 +79,7 @@ From a command prompt or terminal:
 1.  `cd` to the `eclipse-testing` directory
 2.  \[Until  is fixed ...\] Pick a platform specific
     `testing.properties` file from
-    [production/testScripts/configuration/sdk.tests/testConfigs](http://git.eclipse.org/c/platform/eclipse.platform.releng.aggregator.git/tree/production/testScripts/configuration/sdk.tests/testConfigs)
+    [production/testScripts/configuration/sdk.tests/testConfigs](https://github.com/eclipse-platform/eclipse.platform.releng.aggregator/tree/master/production/testScripts/configuration/sdk.tests/testConfigs)
     and copy it here.
 3.  Execute the following command:
 
@@ -177,7 +177,7 @@ indicative of tests passing.
 ### Appendix A: Test Targets
 
 Ant targets in the [overall, main
-test.xml](http://git.eclipse.org/c/platform/eclipse.platform.releng.aggregator.git/tree/eclipse.platform.releng.tychoeclipsebuilder/eclipse-junit-tests/src/main/scripts/test.xml)
+test.xml](https://github.com/eclipse-platform/eclipse.platform.releng.aggregator/blob/master/production/testScripts/configuration/sdk.tests/testScripts/test.xml)
 which execute specific test suites. Typically each corresponds to the
 execution of a test plug-in's test.xml. In addition to specific test
 suites, there are some targets that define a group of tests, for example
@@ -188,7 +188,7 @@ run.
 All of these, groups and specific test suites, should be viewed as
 examples at a point in time, as the exact list changes over time, and
 the [overall, main
-test.xml](http://git.eclipse.org/c/platform/eclipse.platform.releng.aggregator.git/tree/eclipse.platform.releng.tychoeclipsebuilder/eclipse-junit-tests/src/main/scripts/test.xml)
+test.xml](https://github.com/eclipse-platform/eclipse.platform.releng.aggregator/blob/master/production/testScripts/configuration/sdk.tests/testScripts/test.xml)
 file has the definitive list.
 
 <table>
@@ -428,10 +428,10 @@ file has the definitive list.
 Technically, any supported platform can be tested, but some are
 supported "out of the box" and others would require a change to the
 [overall, main
-test.xml](http://git.eclipse.org/c/platform/eclipse.platform.releng.aggregator.git/tree/eclipse.platform.releng.tychoeclipsebuilder/eclipse-junit-tests/src/main/scripts/test.xml)
+test.xml](https://github.com/eclipse-platform/eclipse.platform.releng.aggregator/blob/master/production/testScripts/configuration/sdk.tests/testScripts/test.xml)
 file. The following table contains the more common values that can be
 used with the -os, -ws, and -arch switches, but the [overall, main
-test.xml](http://git.eclipse.org/c/platform/eclipse.platform.releng.aggregator.git/tree/eclipse.platform.releng.tychoeclipsebuilder/eclipse-junit-tests/src/main/scripts/test.xml)
+test.xml](https://github.com/eclipse-platform/eclipse.platform.releng.aggregator/blob/master/production/testScripts/configuration/sdk.tests/testScripts/test.xml)
 file has the most comprehensive list for any point in time.
 
 <table>
