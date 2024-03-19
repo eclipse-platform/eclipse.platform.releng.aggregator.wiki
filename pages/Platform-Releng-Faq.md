@@ -48,6 +48,56 @@ This is done using the I-build composite repository, so we need at least 1 worki
 
 When we run "markUnstable" job, that particular build will be removed from composite reducing the number builds available in the composite. One can add new builds to composite using markStable job. Please make sure the composite do not go empty. Sometimes we may want to mark multiple builds as unstable. In those cases we may end up with empty composite. Keep at least 1 build in the repository otherwise I-build script will fail.
 
+## How to fix unstable build
+
+The build usually marked as "unstable" if tycho detects no source code changes but build will produce a different artifact, compared with the "baseline" (previous stable I-Build).
+
+In such case a file called `artifactcomparisons.zip` can be found at `https://download.eclipse.org/eclipse/downloads/drops4/<IBuild-ID>/buildlogs/comparatorlogs/`.
+
+One can download this file, extract it and check "build vs baseline" versions of affected bundles.
+
+**Only if** the analysis shows, that despite no code change in the bundle the generated binary must be really updated, one should "touch" the bundle in question.
+
+This "touching" process can be automated by using [TouchBundles.java](https://github.com/eclipse-platform/eclipse.platform.releng.aggregator/blob/master/eclipse.platform.releng/bundles/org.eclipse.releng.tests/src/org/eclipse/releng/tests/TouchBundles.java). 
+
+Preconditions: 
+1. `artifactcomparisons.zip` is extracted to some directory
+2. All SDK git repositories referenced by aggregator build are locally checked out at some common root directory
+
+One can run [TouchBundles.java](https://github.com/eclipse-platform/eclipse.platform.releng.aggregator/blob/master/eclipse.platform.releng/bundles/org.eclipse.releng.tests/src/org/eclipse/releng/tests/TouchBundles.java) from IDE with 3 arguments:
+1. first is path to the extracted artifactcomparisons.zip,
+2. path to the root directory with all repositories,
+3. the ticket message to mention in `forceQualifierUpdate.txt` file.
+
+Here is an example .launch file:
+```
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<launchConfiguration type="org.eclipse.jdt.launching.localJavaApplication">
+    <booleanAttribute key="org.eclipse.debug.core.ATTR_FORCE_SYSTEM_CONSOLE_ENCODING" value="false"/>
+    <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_PATHS">
+        <listEntry value="/org.eclipse.releng.tests/src/org/eclipse/releng/tests/TouchBundles.java"/>
+    </listAttribute>
+    <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_TYPES">
+        <listEntry value="1"/>
+    </listAttribute>
+    <listAttribute key="org.eclipse.debug.ui.favoriteGroups">
+        <listEntry value="org.eclipse.debug.ui.launchGroup.run"/>
+    </listAttribute>
+    <booleanAttribute key="org.eclipse.jdt.launching.ATTR_ATTR_USE_ARGFILE" value="false"/>
+    <booleanAttribute key="org.eclipse.jdt.launching.ATTR_SHOW_CODEDETAILS_IN_EXCEPTION_MESSAGES" value="true"/>
+    <booleanAttribute key="org.eclipse.jdt.launching.ATTR_USE_CLASSPATH_ONLY_JAR" value="false"/>
+    <booleanAttribute key="org.eclipse.jdt.launching.ATTR_USE_START_ON_FIRST_THREAD" value="true"/>
+    <stringAttribute key="org.eclipse.jdt.launching.MAIN_TYPE" value="org.eclipse.releng.tests.TouchBundles"/>
+    <stringAttribute key="org.eclipse.jdt.launching.MODULE_NAME" value="org.eclipse.releng.tests"/>
+    <stringAttribute key="org.eclipse.jdt.launching.PROGRAM_ARGUMENTS" value="/home/aloskuto/Downloads/artifactcomparisons /data/git ${string_prompt}"/>
+    <stringAttribute key="org.eclipse.jdt.launching.PROJECT_ATTR" value="org.eclipse.releng.tests"/>
+</launchConfiguration>
+```
+
+After execution of this task, each affected bundle will have an updated or created `forceQualifierUpdate.txt` file with the message provided.
+
+All what would be needed after that is to commit changes, create PR's and eventually update bundle versions (if they weren't updated yet for the release).
+
 ## How to add new tests bundles to run during automated tests
 
 ### Typical test workflow
