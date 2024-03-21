@@ -17,8 +17,8 @@ Automated](Platform-Build-Automated).
 
 The builds can be triggered manually or scheduled to run at a specified
 time. The build jobs are available at [releng JIPP
-instance](https://ci.eclipse.org/releng/view/Builds/). We use
-[I-build](https://ci.eclipse.org/releng/view/Builds/job/I-build-4.13/)
+instance](https://ci.eclipse.org/releng/job/Builds/). We use
+[I-build](https://ci.eclipse.org/releng/job/Builds/job/I-build-4.32/)
 for integration builds. These jobs can be directly triggered after
 logging in or can be scheduled by modifying the configuration of the
 specific job.
