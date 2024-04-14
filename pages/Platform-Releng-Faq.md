@@ -58,16 +58,19 @@ One can download this file, extract it and check "build vs baseline" versions of
 
 **Only if** the analysis shows, that despite no code change in the bundle the generated binary must be really updated, one should "touch" the bundle in question.
 
-This "touching" process can be automated by using [TouchBundles.java](https://github.com/eclipse-platform/eclipse.platform.releng.aggregator/blob/master/eclipse.platform.releng/bundles/org.eclipse.releng.tests/src/org/eclipse/releng/tests/TouchBundles.java). 
+This "touching" process can be automated by using [TouchBundles.java](https://github.com/eclipse-platform/eclipse.platform.releng.buildtools/blob/master/bundles/org.eclipse.releng.tools/src/org/eclipse/releng/tools/TouchBundles.java).
+
+Best way to run [TouchBundles.java](https://github.com/eclipse-platform/eclipse.platform.releng.buildtools/blob/master/bundles/org.eclipse.releng.tools/src/org/eclipse/releng/tools/TouchBundles.java) is to import [org.eclipse.releng.tools](https://github.com/eclipse-platform/eclipse.platform.releng.buildtools/tree/master/bundles/org.eclipse.releng.tools) project into Eclipse workspace and run [TouchBundles.java](https://github.com/eclipse-platform/eclipse.platform.releng.buildtools/blob/master/bundles/org.eclipse.releng.tools/src/org/eclipse/releng/tools/TouchBundles.java) as a standalone Java application with few extra arguments specified.
 
 Preconditions: 
 1. `artifactcomparisons.zip` is extracted to some directory
 2. All SDK git repositories referenced by aggregator build are locally checked out at some common root directory
 
-One can run [TouchBundles.java](https://github.com/eclipse-platform/eclipse.platform.releng.aggregator/blob/master/eclipse.platform.releng/bundles/org.eclipse.releng.tests/src/org/eclipse/releng/tests/TouchBundles.java) from IDE with 3 arguments:
+One can run [TouchBundles.java](https://github.com/eclipse-platform/eclipse.platform.releng.buildtools/blob/master/bundles/org.eclipse.releng.tools/src/org/eclipse/releng/tools/TouchBundles.java) from IDE with 4 arguments:
 1. first is path to the extracted artifactcomparisons.zip,
-2. path to the root directory with all repositories,
-3. the ticket message to mention in `forceQualifierUpdate.txt` file.
+2. path to the root directory with all SDK related repositories,
+3. last SDK release tag (like `R4_31`)
+4. the ticket message to mention in `forceQualifierUpdate.txt` file (usually simply link to the related github tiket).
 
 Here is an example .launch file:
 ```
@@ -75,7 +78,7 @@ Here is an example .launch file:
 <launchConfiguration type="org.eclipse.jdt.launching.localJavaApplication">
     <booleanAttribute key="org.eclipse.debug.core.ATTR_FORCE_SYSTEM_CONSOLE_ENCODING" value="false"/>
     <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_PATHS">
-        <listEntry value="/org.eclipse.releng.tests/src/org/eclipse/releng/tests/TouchBundles.java"/>
+        <listEntry value="/org.eclipse.releng.tools/src/org/eclipse/releng/tools/TouchBundles.java"/>
     </listAttribute>
     <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_TYPES">
         <listEntry value="1"/>
