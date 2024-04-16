@@ -101,6 +101,10 @@ After execution of this task, each affected bundle will have an updated or creat
 
 All what would be needed after that is to commit changes, create PR's and eventually update bundle versions (if they weren't updated yet for the release).
 
+## How to rebuild ecj after unstable build
+
+Assuming the SDK build was marked as unstable after ECJ (compiler) changes, to make sure the github PR validation jobs don't show same warnings one has to deploy & update ECJ snapshot configured. See https://github.com/eclipse-jdt/eclipse.jdt.core/wiki/ECJ#deploying-new-ecj-version-for-use-in-sdk-build
+
 ## How to add new tests bundles to run during automated tests
 
 ### Typical test workflow
