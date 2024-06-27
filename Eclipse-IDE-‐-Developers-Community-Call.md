@@ -45,3 +45,6 @@ If specific issues or changes are discussed, the exchanged arguments should be s
         - Suggestion: Generate constants (e.g. by PDE) that represent contained resources and provide coordinates to access them.
         The class and its constants are API and therefore the resources implicitly become part of the API, which can be checked with existing tools. Issue created: https://github.com/eclipse-pde/eclipse.pde/discussions/1315
         - It should be discussed and stated if the path of the referenced resources within the bundle may change and if the content of the resources may change, while preserving the purpose. E.g. may a close-icon be redesigned while still being a close-icon.
+    - Short discussion about API-check failures in CI builds due to 'Component was disposed' errors.
+        - https://github.com/eclipse-pde/eclipse.pde/issues/553
+        - https://github.com/eclipse-pde/eclipse.pde/issues/1310
