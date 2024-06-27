@@ -29,3 +29,19 @@ If specific issues or changes are discussed, the exchanged arguments should be s
     - Where to report issues if the exact project is unknown?<br>
     Currently https://github.com/eclipse-platform/.github/issues
         In the future hopefully in the 'eclipse-ide' GitHub organization
+
+- #### 27th June 2024
+  The following topics were discussed
+    - Discussion about the requirement of the Eclipse-IDE respectively the requiring Java-21
+        - It would be nice to inform the user better during the update-process, for example show a corresponding dialog in the IDE.
+        - Discussion about if/when Eclipse SDK/top-levle projects should require Java-21
+            - Set up rules for Eclipse SDK/top-level projects (PMC TODO)
+            - Suggestion to add code that uses 
+            - Code that uses Java-22 _Foreign Function and Memory Access_ API could be placed in dedicated fragment to be usable before Java-25 is used in general.
+    - Appeal to re-use existing images or shared images to not replicate e.g. a close icon in 20 bundles (which is currently the case).
+    It unnecessarily increases the size of an installation, the required memory at runtime and the time to load all images.
+    Problem: Icons are resources and not 'API'.
+        - Images in platform plugins are quite stable.
+        - Suggestion: Generate constants (e.g. by PDE) that represent contained resources and provide coordinates to access them.
+        The class and its constants are API and therefore the resources implicitly become part of the API, which can be checked with existing tools. Issue created: https://github.com/eclipse-pde/eclipse.pde/discussions/1315
+        - It should be discussed and stated if the path of the referenced resources within the bundle may change and if the content of the resources may change, while preserving the purpose. E.g. may a close-icon be redesigned while still being a close-icon.
