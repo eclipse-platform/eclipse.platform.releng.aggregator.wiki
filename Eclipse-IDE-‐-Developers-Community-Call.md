@@ -62,5 +62,6 @@ If specific issues or changes are discussed, the exchanged arguments should be s
 			
         - Provide and document a clear way to set up a developer IDE for contributions to Eclipse
         There should be a "gold standard for how to setup as a new contributor". Of course different ways are possible but one only 'ideal' way should be recommended and described (describing all can be confusing).
+          - One suggestion was to replace the Eclipse Committer Package by a corresponding Oomph configuration based on the Eclipse-SDK?
 			
         - There is no `Report a bug button` in the IDE that leads to a place where one can start to report a bug or gets instructions how to contribute.
