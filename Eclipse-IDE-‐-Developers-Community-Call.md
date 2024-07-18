@@ -53,10 +53,11 @@ If specific issues or changes are discussed, the exchanged arguments should be s
     - How to simplify the contribution process or what are the current pain-points during contributions, for experienced and new committers?
         - Unexpected build failures
             - Due to necessary service/micro version bumps, especially in the beginning of a development cycle
+              - A concept about a work-flow that automatically creates the necessary version bump commits, based on existing Tycho capabilities, has been discussed.
             - Intermittent failure of API tooling
              Already mentioned last time, see https://github.com/eclipse-pde/eclipse.pde/issues/553 and https://github.com/eclipse-pde/eclipse.pde/issues/1310
             - JGit Error in the end of a Tycho-build: `java.lang.NoClassDefFoundError: org/eclipse/jgit/internal/JGitText`
-              Actually harmless but confusing for those that don't know it
+              - Actually harmless but confusing for those that don't know it
             - Flaky tests in platform.ui
 			
         - Provide and document a clear way to set up a developer IDE for contributions to Eclipse
