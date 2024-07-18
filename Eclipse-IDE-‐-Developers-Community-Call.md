@@ -48,3 +48,18 @@ If specific issues or changes are discussed, the exchanged arguments should be s
     - Short discussion about API-check failures in CI builds due to 'Component was disposed' errors, but no immediate solution is known.
         - https://github.com/eclipse-pde/eclipse.pde/issues/553
         - https://github.com/eclipse-pde/eclipse.pde/issues/1310
+- #### 18th July 2024
+  The following topics were discussed
+    - How to simplify the contribution process or what are the current pain-points during contributions, for experienced and new committers?
+        - Unexpected build failures
+            - Due to necessary service/micro version bumps, especially in the beginning of a development cycle
+            - Intermittent failure of API tooling
+             Already mentioned last time, see https://github.com/eclipse-pde/eclipse.pde/issues/553 and https://github.com/eclipse-pde/eclipse.pde/issues/1310
+            - JGit Error in the end of a Tycho-build: `java.lang.NoClassDefFoundError: org/eclipse/jgit/internal/JGitText`
+              Actually harmless but confusing for those that don't know it
+            - Flaky tests in platform.ui
+			
+        - Provide and document a clear way to set up a developer IDE for contributions to Eclipse
+        There should be a "gold standard for how to setup as a new contributor". Of course different ways are possible but one only 'ideal' way should be recommended and described (describing all can be confusing).
+			
+        - There is no `Report a bug button` in the IDE that leads to a place where one can start to report a bug or gets instructions how to contribute.
