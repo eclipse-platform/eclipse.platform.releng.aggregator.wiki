@@ -65,3 +65,21 @@ If specific issues or changes are discussed, the exchanged arguments should be s
           - One suggestion was to replace the Eclipse Committer Package by a corresponding Oomph configuration based on the Eclipse-SDK?
 			
         - There is no `Report a bug button` in the IDE that leads to a place where one can start to report a bug or gets instructions how to contribute.
+- #### 1st August 2024
+  The following topics were discussed
+    - We now own the `https://github.com/eclipse-ide` Github organization
+      - Content is work in progress
+      - Is intended to become in the future the main starting point for contributors of code, reporters of issues, developers 
+        - Should become the target of the Contributing menu entry in the IDE in future
+      - Suggestion to add a guide to find the right repository to report an issue or to start contributing
+        - It is to be decided if the `eclipse-ide` organization should also provide a general purpose issue tracker for IDE related issues, that are then redirected (with the help of EF-infra team tooling, Otterdog based?) to the right target
+      - TBD: How to assemble/maintain a list of projects/repositories related to the Eclipse-IDE there
+        - All from SimRel? Or let projects opt-in and let them provide a short description
+        - Generate it automatically from the list of Eclipse projects?
+        - Explain that an Eclipse installation can also contain third-party Plug-ins (e.g. from Marketplace)
+      - Guide to extract the corresponding issue from a error-message/stack-trace e.g. from error-log
+        - Remind that error-log can be source of valuable information
+      - Suggestion to use Mylyn to help identifying the desired repository to report an issue/start contributing and to e.g. see issues.
+      - Provide a Codespace/Gitpod/web-container like environment for Eclipse development
+        - Suggestion to contact Gitpot, since people who used to be at Eclipse are involved
+        - Could be a bigger task
