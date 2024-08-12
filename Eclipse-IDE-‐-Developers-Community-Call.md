@@ -58,6 +58,8 @@ If specific issues or changes are discussed, the exchanged arguments should be s
              Already mentioned last time, see https://github.com/eclipse-pde/eclipse.pde/issues/553 and https://github.com/eclipse-pde/eclipse.pde/issues/1310
             - JGit Error in the end of a Tycho-build: `java.lang.NoClassDefFoundError: org/eclipse/jgit/internal/JGitText`
               - Actually harmless but confusing for those that don't know it
+              - Edit: This is already fixed and only has to be released:
+                https://github.com/eclipse-tycho/tycho/issues/3489
             - Flaky tests in platform.ui
 			
         - Provide and document a clear way to set up a developer IDE for contributions to Eclipse
