@@ -85,3 +85,24 @@ If specific issues or changes are discussed, the exchanged arguments should be s
       - Provide a Codespace/Gitpod/web-container like environment for Eclipse development
         - Suggestion to contact Gitpot, since people who used to be at Eclipse are involved
         - Could be a bigger task
+
+- #### 15st August 2024
+  The following topics were discussed
+    - How to handle the current state of the modernized Theming?
+
+      Create an opinion poll, to gather feedback from the community (open till Tuesday 20th of August 23:59 UTC).
+      Poll is non-binding, final decision is made by Committers. Send it to cross-platform.
+      Options:
+        - Only keep the modernized theme as default
+        - Keep old as a another/second `Classic` separate theme (allows opt-out of the modernized theme)
+          How long it's kept it is another question, but it will not be maintained by the providers of the new theme
+        - Provide the new theme as a new `Modern` theme (opt-in)
+        - Revert for the release and reapply it in the beginning of next development cycle
+      
+      Keeping the old theming could act as a save guard in case severely broken elements were not discovered before the release and gives more time to those that need to adapt to it.
+
+    - SWT Edge Browser
+        https://github.com/eclipse-platform/eclipse.platform.swt/discussions/1406
+        - Raised the general question how to introduce new features that ar only available for one OS/platform and can therefore not be made a cross-platform API:
+          Suggestion for a work-around to handle it:
+          https://akurtakov.blogspot.com/2016/09/runtime-css-styling-for-swt.html
