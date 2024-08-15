@@ -88,18 +88,18 @@ If specific issues or changes are discussed, the exchanged arguments should be s
 
 - #### 15st August 2024
   The following topics were discussed
-    - How to handle the current state of the modernized Theming?
+    - How to handle the current state of the [modernized theming](https://github.com/eclipse-platform/eclipse.platform.ui/issues/2114)?
 
       Create an opinion poll, to gather feedback from the community (open till Tuesday 20th of August 23:59 UTC).
       Poll is non-binding, final decision is made by Committers. Send it to cross-platform.
       Options:
-        - Only keep the modernized theme as default
-        - Keep old as a another/second `Classic` separate theme (allows opt-out of the modernized theme)
-          How long it's kept it is another question, but it will not be maintained by the providers of the new theme
-        - Provide the new theme as a new `Modern` theme (opt-in)
-        - Revert for the release and reapply it in the beginning of next development cycle
+        - Only keep the modernized light-theme as default
+        - Keep old light-theme as another/second `Light Classic/Legacy` separate theme (allows opt-out of the modernized theme)
+            How long it's kept it is another question, but it will not be maintained by the providers of the new theme
+        - Provide the new light-theme as a new `Modern Light` theme (opt-in)
+        - Revert the new light-theme for the release and reapply it in the beginning of next development cycle (effectively option 1, but delayed)
       
-      Keeping the old theming could act as a save guard in case severely broken elements were not discovered before the release and gives more time to those that need to adapt to it.
+      Keeping the old theming could act as a save guard in case severely broken elements were not discovered before the release and gives more time to those that need to adapt to it. However that is only possible for the light-theme. Because the dark-theme as a lot of extensions it would be too much work to provide more than one dark-theme.
 
     - SWT Edge Browser
         https://github.com/eclipse-platform/eclipse.platform.swt/discussions/1406
