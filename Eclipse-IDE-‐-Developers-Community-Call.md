@@ -86,7 +86,7 @@ If specific issues or changes are discussed, the exchanged arguments should be s
         - Suggestion to contact Gitpot, since people who used to be at Eclipse are involved
         - Could be a bigger task
 
-- #### 15st August 2024
+- #### 15th August 2024
   The following topics were discussed
     - How to handle the current state of the [modernized theming](https://github.com/eclipse-platform/eclipse.platform.ui/issues/2114)?
 
@@ -106,3 +106,25 @@ If specific issues or changes are discussed, the exchanged arguments should be s
         - Raised the general question how to introduce new features that ar only available for one OS/platform and can therefore not be made a cross-platform API:
           Suggestion for a work-around to handle it:
           https://akurtakov.blogspot.com/2016/09/runtime-css-styling-for-swt.html
+- #### 29th August 2024
+  The following topics were discussed
+    - Input for work on supporting SVG image in SWT
+        - On Linux/Mac SVG support is nativly available for rendering SVG as a raster-image
+        - On Windows a third-party library has to be used to render an SVG
+            - Multiple libraries should be compared regarding rendering performance and capabilities
+            - Existing pipeline for static rendering of SVG to PNG in platform.releng using batik SVG
+                - https://github.com/eclipse-platform/eclipse.platform.images/blob/master/org.eclipse.images.renderer/src/main/java/org/eclipse/images/renderer/RenderMojo.java
+                - https://xmlgraphics.apache.org/batik/
+            - Searching the Internet for 'Java render SVG' provides links to multiple rendering libries
+        - 'API' for SVG support has to be completed but for Linux much work has already been done under the hood
+        - https://bugs.eclipse.org/bugs/show_bug.cgi?id=545800
+        - Advantages of SVG are not only sharper images and more flexible resolution, but also less disk-space use because an icon is only provided once instead of multiple for each resolution and SVG often has better fonts
+        - Possible alternative is using emojis
+            - Managed by the OS, high resolution, zero disk-space required
+            - but difficult to decorate and e.g. no way to show it in a disable state
+    -  Heads up about the Security team suggestion of the EF-secutiry stuff
+    - Discussion about the revised mission statement of the Eclipse IDE Working Group
+        - https://github.com/eclipse-platform/eclipse.platform.releng.aggregator/discussions/2237
+    - Request for feedback on the Communit issues:
+        - https://gitlab.eclipse.org/groups/eclipse-wg/ide-wg/-/epics?state=opened&page=1&sort=start_date_desc
+        - https://gitlab.eclipse.org/eclipse-wg/ide-wg/community
