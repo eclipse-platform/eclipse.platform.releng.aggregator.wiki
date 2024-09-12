@@ -128,3 +128,16 @@ If specific issues or changes are discussed, the exchanged arguments should be s
     - Request for feedback on the Communit issues:
         - https://gitlab.eclipse.org/groups/eclipse-wg/ide-wg/-/epics?state=opened&page=1&sort=start_date_desc
         - https://gitlab.eclipse.org/eclipse-wg/ide-wg/community
+Meeting minutes
+
+- #### 12th September 2024
+  The following topics were discussed
+    - State of Linux/Wayland support in SWT
+        - At the moment only latest LTS of Ubunutu/Suse/REHL is fully supported, but Wayland will become important in the future
+        - Suggestion to clarify in the API documentation of known limitations on some platforms that cannot be resolved (e.g. due to design decision of that platform)
+        - Win32 API might change soon too that need adaption for SWT on Windows
+    - Discussion about Marketplace client issues in the new release integration
+        - Some background information
+    - A summary of the PMC's decision about rules when new java versions are permitted to be used as required execution environment of a bundle were given
+        - The details will be published in written form soon
+
