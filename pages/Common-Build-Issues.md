@@ -11,7 +11,7 @@ Error message:
  [ERROR]   Cannot satisfy dependency: org.eclipse.equinox.sdk.product 4.9.0.qualifier depends on: org.eclipse.equinox.p2.iu; org.eclipse.equinox.sdk.feature.group 0.0.0
  [ERROR]
 ```
-**Problem Analysis and solution:**
+**Problem Analysis and solution**
 
 This happens when we have nested features, in this case we have the
 following features nested. org.eclipse.equinox.server.p2
@@ -53,7 +53,7 @@ Error message:
    From: Eclipse Platform 4.8.0.I20180611-0500 (org.eclipse.platform.ide 4.8.0.I20180611-0500)
    To: org.eclipse.equinox.p2.iu; org.eclipse.platform.feature.group [4.8.0.v20180611-0656,4.8.0.v20180611-0656]
 ```
-**Problem Analysis and solution:**
+**Problem Analysis and solution**
 
 We use an eclipse instance for generating different build reports. This
 instance is created by adding org.eclipse.pde.api.tools,
@@ -67,3 +67,30 @@ commandline. This can be fixed by changing the base dir and base label
 [here](https://git.eclipse.org/c/platform/eclipse.platform.releng.aggregator.git/tree/eclipse.platform.releng.tychoeclipsebuilder/eclipse/getBaseBuilderAndTools.xml#n94)
 
 -----
+## Missing version increments
+Error message:
+```
+Error:  Failed to execute goal tycho-p2-extras:compare-version-with-baselines (compare-artifact-version-with-release)
+on project org.eclipse.e4.core.tools.feature:
+Only qualifier changed for (org.eclipse.e4.core.tools.feature.feature.jar/4.30.300.v20240921-0828).
+Expected to have bigger x.y.z than what is available in baseline (4.30.300.v20240806-1811) -> [Help 1]
+```
+**Problem Analysis and solution**
+
+This error indicates that a change was detected in the affected project compared to the last release (in this case in `org.eclipse.e4.core.tools.feature`), but the project's version didn't change. According to the rules of semantic versioning at least the _service_ segment of an artifact's version should be increased if an artifact is changed between releases.
+
+The solution to this problem is to increment the _service_/_micro_ segment of the version by `+100` in the project's `META-INF/MANFIEST.MF` or `feature.xml`, depending on if it is a _Plug-in_ or _Feature_ project.
+The change is ideally applied in a separate commit with the standard message: `Version bump(s) for <sdk-version> stream`.
+
+In general it can also be necessary to increment the _minor_ or _major_ version segment if a project's API is changed, but this is indicated by different errors.
+
+**Frequently asked question**
+- Why is the service version segment bumped by `+100`?
+  
+  This rule allows orderly versioning in potential maintenance releases.
+  By incrementing the service segment by `+100`, e.g. from `4.30.300` to `4.30.400`, it remains possible to have a service version increments on maintenance branches that are semantically smaller than the version of the following release, even if they are done at a later point in time.
+- What is the benefit of applying the version bump in a separate commit?
+  
+  Applying version increments in a separate commit makes it easier to identify a version increment in the Git history.
+  It also eases reverting code changes. If a revert is necessary one can then simply revert a problematic commit without the need to remove version decrements from the reverting commit.
+  This is important because **versions must not go backwards**, otherwise updates will not work.
