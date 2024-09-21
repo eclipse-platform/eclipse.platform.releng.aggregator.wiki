@@ -1,9 +1,6 @@
-### Common build failures
-
------
+## Common build failures
 
 Error message:
-
 ```
  [ERROR] Cannot resolve project dependencies:
  [ERROR]   Software being installed: org.eclipse.equinox.sdk.product 4.9.0.qualifier
@@ -14,8 +11,7 @@ Error message:
  [ERROR]   Cannot satisfy dependency: org.eclipse.equinox.sdk.product 4.9.0.qualifier depends on: org.eclipse.equinox.p2.iu; org.eclipse.equinox.sdk.feature.group 0.0.0
  [ERROR]
 ```
-
-Problem Analysis and solution:
+**Problem Analysis and solution:**
 
 This happens when we have nested features, in this case we have the
 following features nested. org.eclipse.equinox.server.p2
@@ -29,11 +25,7 @@ file present alongside those features. Also raised
 against Tycho to address this
 
 -----
-
------
-
 Error message:
-
 ```
  Installing org.eclipse.pde.api.tools 1.1.400.v20180727-1338.
  Installing org.eclipse.releng.build.tools.feature.feature.group 1.0.101.v20170602-0639.
@@ -61,8 +53,7 @@ Error message:
    From: Eclipse Platform 4.8.0.I20180611-0500 (org.eclipse.platform.ide 4.8.0.I20180611-0500)
    To: org.eclipse.equinox.p2.iu; org.eclipse.platform.feature.group [4.8.0.v20180611-0656,4.8.0.v20180611-0656]
 ```
-
-Problem Analysis and solution:
+**Problem Analysis and solution:**
 
 We use an eclipse instance for generating different build reports. This
 instance is created by adding org.eclipse.pde.api.tools,
