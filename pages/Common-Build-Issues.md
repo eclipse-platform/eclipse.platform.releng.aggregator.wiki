@@ -1,5 +1,3 @@
-## Common Build issues
-
 ### Common build failures
 
 -----
