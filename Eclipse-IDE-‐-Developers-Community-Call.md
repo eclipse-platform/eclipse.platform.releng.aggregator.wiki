@@ -141,3 +141,22 @@ Meeting minutes
     - A summary of the PMC's decision about rules when new java versions are permitted to be used as required execution environment of a bundle were given
         - The details will be published in written form soon
 
+- #### 26th September 2024
+  The following topics were discussed
+   - Current state of UI-refresh and how to proceed (https://github.com/eclipse-platform/eclipse.platform.ui/issues/2114)
+     - Should the theme be tailored for IDEs (with an Editor as 'main actor') or should it be designed for general RCP applications focused
+     - Suggestion to keep the old theme for now in a separated file in the git-tree (but not deliver it) as a public archive so that those interested can easily fetch it and maintain it if desired.
+   - State of AI support in Eclipse
+     - Prerequisites are getting in shape
+       - Edge Integration
+       - Code-Mining (for 'ghost text')
+       - Extraction of the IDE context to feed it back to a LLM
+   - Call for actions to flag more issues as 'Good first issue'
+   - Report about resolution of identified contribution obstacles (discussed in #18th-july-2024):
+     - Workflow for automatic version bumps is being rolled out
+     - Tycho 4.0.9 does not display a JGit error in the end anymore
+   - How to keep the number of attendees to this call up? Without prior notification this attendee count significantly declines)
+     - Link the dev-call in the Contributing section of the TLP repos and spread the word in issues/PRs.
+     - Keep the notification mails (those that are not interested will eventually filter them).
+     - Have potential topics pre-selected and listed in the reminder mail
+       - Open discussion remains possible and input is more than welcome
