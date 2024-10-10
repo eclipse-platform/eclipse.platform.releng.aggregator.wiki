@@ -165,12 +165,12 @@ Meeting minutes
   The following topics were discussed
    - Report about the progress in SVG support for SWT.
    - Question if there are existing users of the `linux.ppc64le` port of SWT and Eclipse/Equinox
-     - If it is not used and nobody is interested in the maintanance, we consider dropping it to reduce future maintenance effort.
+     - If it is not used and nobody is interested in the maintenance, we consider dropping it to reduce future maintenance effort.
    - Raised the question if it's possible to systematically fade-out support for older OS versions, mainly in SWT
      - Idea was to add OSGi requirements and capabilities, but it's hardly feasible to correctly determine the capabilities at runtime correctly.
        - Some APIs are added only with specific updates
        - E.g. Under Linux different distributions deliver different versions of libraries or even patch them.
-   - Heads up that PHP on eclipse.dev project websites will not be supported anymore by the EF after December
+   - Heads up that PHP on `eclipse.dev` project websites will not be supported anymore by the EF after December
      - Relevance of current content should be checked first and irrelevant or outdated content should be removed before anything is migrated
      - Instead of migrating the page the relevant content could also either be moved into the GitHub repository, e.g. into the README or could be added to the PMI entry of the project
        - The project's dev website could then simply point to the PMI entry or the Github page.
@@ -178,5 +178,5 @@ Meeting minutes
          - https://eclipse.dev/pde/
          - PMI entry: https://projects.eclipse.org/projects/eclipse.pde
          - Github page: https://github.com/eclipse-pde/eclipse.pde
-   - No call in two weeks because of EclipseCon
+   - No call in two weeks because of _EclipseCon/OCX 2024_
      - Meeting will be removed from calendar, but no reminder/announcement will be send (drops the number of participants any ways).
