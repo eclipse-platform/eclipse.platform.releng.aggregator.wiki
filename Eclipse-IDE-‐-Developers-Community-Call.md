@@ -180,3 +180,8 @@ Meeting minutes
          - Github page: https://github.com/eclipse-pde/eclipse.pde
    - No call in two weeks because of _EclipseCon/OCX 2024_
      - Meeting will be removed from calendar, but no reminder/announcement will be send (drops the number of participants any ways).
+- #### 7th November 2024
+  The following topics were discussed
+   - Possibilities to depend on or include a library for SVG rendering in SWT.
+   - Usage of the latest JDK-23 early access build in I-Build tests for Linux-java23, which currently have failures due to a bug in JDT 23.0.1.
+
