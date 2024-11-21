@@ -180,8 +180,22 @@ Meeting minutes
          - Github page: https://github.com/eclipse-pde/eclipse.pde
    - No call in two weeks because of _EclipseCon/OCX 2024_
      - Meeting will be removed from calendar, but no reminder/announcement will be send (drops the number of participants any ways).
+
 - #### 7th November 2024
   The following topics were discussed
    - Possibilities to depend on or include a library for SVG rendering in SWT.
    - Usage of the latest JDK-23 early access build in I-Build tests for Linux-java23, which currently have failures due to a bug in JDT 23.0.1.
 
+- #### 21th November 2024
+  The following topics were discussed
+   - Progress report in built-in support in SWT for rendering SVG-images
+     - No API changes will be necessary, users can just pass SVG-files like now other formats can be passed
+     - Current plan is to use the [JSVG](https://github.com/weisJ/jsvg)
+       - Performance is probably sufficient, but caching results is probably desired -> Good occasion to clean-up duplicated images
+       - License is compatible: MIT License
+       - Integration of JSVG as a dependency
+         - Suggestion to make SVG-rendering support optional in the beginning and to pull in JSVG as runtime dependency using a fragment.
+         - Alternatives are adding a runtime dependency for JSVG to SWT or to embedded the jar or 'shade' it's content into SWT.
+   - Some discussion about tool support to ensure embedded resource exist at a specified path.
+     - https://github.com/eclipse-pde/eclipse.pde/discussions/1315
+   
