@@ -206,5 +206,6 @@ Meeting minutes
    - Heads up and discussion about: https://github.com/eclipse-platform/eclipse.platform.ui/discussions/2588 
    - Discussion about icon theming (students of Vector are about to started to work on it)
    - Discussions about https://github.com/eclipse-platform/eclipse.platform.swt/pull/1632
+     - No moving tabs are nice, but the exact 'dirty' symbol might be a (personal) preference.
    - Discussion about making Smoke test results more visible.
      - The could be displayed next to the full I-build test results, but it requires more care, which hopefully come with more attention.
