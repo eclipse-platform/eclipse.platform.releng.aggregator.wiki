@@ -199,3 +199,12 @@ Meeting minutes
    - Some discussion about tool support to ensure embedded resource exist at a specified path.
      - https://github.com/eclipse-pde/eclipse.pde/discussions/1315
    
+- #### 06th December 2024
+  The following topics were discussed
+   - Continue on: https://github.com/eclipse-pde/eclipse.pde/discussions/1315
+     - PR with demonstration: https://github.com/eclipse-equinox/equinox/pull/714
+   - Heads up and discussion about: https://github.com/eclipse-platform/eclipse.platform.ui/discussions/2588 
+   - Discussion about icon theming (students of Vector are about to started to work on it)
+   - Discussions about https://github.com/eclipse-platform/eclipse.platform.swt/pull/1632
+   - Discussion about making Smoke test results more visible.
+     - The could be displayed next to the full I-build test results, but it requires more care, which hopefully come with more attention.
