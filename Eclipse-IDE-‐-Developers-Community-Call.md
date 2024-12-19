@@ -199,7 +199,7 @@ Meeting minutes
    - Some discussion about tool support to ensure embedded resource exist at a specified path.
      - https://github.com/eclipse-pde/eclipse.pde/discussions/1315
    
-- #### 06th December 2024
+- #### 05th December 2024
   The following topics were discussed
    - Continue on: https://github.com/eclipse-pde/eclipse.pde/discussions/1315
      - PR with demonstration: https://github.com/eclipse-equinox/equinox/pull/714
@@ -209,3 +209,19 @@ Meeting minutes
      - No moving tabs are nice, but the exact 'dirty' symbol might be a (personal) preference.
    - Discussion about making Smoke test results more visible.
      - The could be displayed next to the full I-build test results, but it requires more care, which hopefully come with more attention.
+
+- #### 19th December 2024
+  The following topics were discussed
+  - Discussion about https://github.com/eclipse-equinox/equinox/discussions/719
+    - We asked the creator of the discussion to give an introduction and/or demo on the topic at next dev-call to improve the understanding of the general problem domain
+  - State of sticky scrolling respectivly possible enhancements for Java and improvements for CDT:
+    - https://github.com/eclipse-jdt/eclipse.jdt.ui/pull/1851
+  - Discussion about and demo of: https://github.com/eclipse-jdt/eclipse.jdt.ui/pull/1825
+  - Heads-up and short discussion about: https://github.com/eclipse-platform/eclipse.platform/pull/1669
+  - State of SVG support in SWT:
+    - https://github.com/eclipse-platform/eclipse.platform.swt/pull/1638
+    - https://github.com/eclipse-platform/eclipse.platform.swt/discussions/1651
+    - Raised the following questions:
+      - How to deal with replacing existing PNG files by SVGs: Replace or just add?
+      - How to deal with scaling of icons which is usually not fine-grained by default:
+        - https://github.com/eclipse-platform/eclipse.platform.swt/blob/b35fc01c7e8523a98348e1133bdcaf34710144a5/bundles/org.eclipse.swt/Eclipse%20SWT/common/org/eclipse/swt/internal/DPIUtil.java#L53-L75
