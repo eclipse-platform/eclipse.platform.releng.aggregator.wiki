@@ -214,7 +214,7 @@ Meeting minutes
   The following topics were discussed
   - Discussion about https://github.com/eclipse-equinox/equinox/discussions/719
     - We asked the creator of the discussion to give an introduction and/or demo on the topic at next dev-call to improve the understanding of the general problem domain
-  - State of sticky scrolling respectivly possible enhancements for Java and improvements for CDT:
+  - State of sticky scrolling respectively possible enhancements for Java and improvements for CDT:
     - https://github.com/eclipse-jdt/eclipse.jdt.ui/pull/1851
   - Discussion about and demo of: https://github.com/eclipse-jdt/eclipse.jdt.ui/pull/1825
   - Heads-up and short discussion about: https://github.com/eclipse-platform/eclipse.platform/pull/1669
@@ -225,3 +225,20 @@ Meeting minutes
       - How to deal with replacing existing PNG files by SVGs: Replace or just add?
       - How to deal with scaling of icons which is usually not fine-grained by default:
         - https://github.com/eclipse-platform/eclipse.platform.swt/blob/b35fc01c7e8523a98348e1133bdcaf34710144a5/bundles/org.eclipse.swt/Eclipse%20SWT/common/org/eclipse/swt/internal/DPIUtil.java#L53-L75
+
+- #### 16th January 2025
+  The following topics were discussed:
+   - Progress on support for rendering SVG graphics in SWT
+     - Report about and analysis of rendering performance and discussion about possible optimizations
+       - Performance seems slightly worse than displaying png icons:
+        https://github.com/eclipse-platform/eclipse.platform.swt/pull/1638#issuecomment-2589502800
+     - Discussion about when to submit the corresponding PRs and to use it for Eclipse:
+       - Plan is to use SVG icon from the beginning of the next release-cycle (June 2025) on to have enough time for testing of functionality and performance
+       - OSGi metadata generation for JSVG is submitted: https://github.com/weisJ/jsvg/pull/107
+   - Failing ant.ui tests on Windows:
+     - https://github.com/eclipse-platform/eclipse.platform/issues/1684
+   - Effect of the European Union Cyber Receilient Act (CRA)
+     - call to participate in the discussion at the 'open-regulatory-compliance' working group:
+       https://accounts.eclipse.org/mailing-list/open-regulatory-compliance
+ 
+ 
