@@ -240,5 +240,36 @@ Meeting minutes
    - Effect of the European Union Cyber Receilient Act (CRA)
      - call to participate in the discussion at the 'open-regulatory-compliance' working group:
        https://accounts.eclipse.org/mailing-list/open-regulatory-compliance
- 
- 
+- #### 30th January 2025
+  The following topics were discussed: 
+  - Discussion about the requirement of a newer GLIBC version due to work on GTK4:
+    - Starting point is: https://github.com/eclipse-platform/eclipse.platform.swt/pull/1422
+    - Discussion about the impact and possibilities respectivly failed attempts to consider system-capabilities for updates (problem is that especially on Linux, the ECO-system is too diverese to handle).
+    - Suggestion to use a special compiler-flag to instruct the compiler to link against an older version of GLIBC.
+      - Should be a small change but needs extensive testing
+  - Discussion about addition of new bundles to support a PKI Infrastructure
+    - https://github.com/eclipse-platform/eclipse.platform/discussions/680
+    - https://github.com/eclipse-platform/eclipse.platform/pull/1716
+    - Chat about the contributions this change makes:
+      - At it's very bottom it's about adding a customized SSLContext
+      - The customized SSLContext could consider other ca-cert stores than the default one of the JVM and could be combined with the 'trust-store' of the OS that provides even more certificats.
+    - Discussion about if the proposed bundles are better placed in a external bundle published at the Eclipse Market-Place and about the reasons why this is currently difficult
+    - Offer to help subscribing to the required early application start-up events and suggestion to check for missing required extension-points in the Eclipse platform.
+    - General recommednation to split the change up in multiple small additions that can be reviewed and decided separatly.
+  - Discussion about how to evolve interface based APIs
+    - Addition a method to an interface implemented by consumers is a breaking-change.
+    - See also OSGi's provider and consumer type:
+      - https://docs.osgi.org/specification/osgi.core/8.0.0/framework.module.html#framework.module-semantic.versioning
+      - https://docs.osgi.org/specification/osgi.core/8.0.0/framework.module.html#framework.module-semantic.versioning.type.roles
+      - https://docs.osgi.org/javadoc/osgi.annotation/8.0.0/org/osgi/annotation/versioning/ConsumerType.html
+      - https://docs.osgi.org/javadoc/osgi.annotation/8.0.0/org/osgi/annotation/versioning/ProviderType.html
+      -> Only `Consumer-types` are difficult to extend, Provider types can have methods added like in regular classes as only providers implement them
+    - Recommendation to use PDE-APItools `@noextend` and `@noimplement` annotations to clearify this.
+    - For `Consumer-types` the only perfectly clean way is to add new extension interfaces that extend the existing interface and add new methods so that it's an active choice to switch for implementing users.
+      This is already done by Eclipse-Platform/JDT/...
+      An alternative is adding methods as default methods, but this has the risk to break clients as implementors could have already a conflicting method defined.
+      But risks could be accepted and even JDK recently added new methods to Collection API with the addition of Sequenced Collections via [JEP 431](https://openjdk.org/jeps/431)
+      Another alternative is to introduce a whole new interface/infrastructure.
+    - See also
+      - https://github.com/eclipse-platform/eclipse.platform.releng.aggregator/wiki/Version-Numbering
+      - https://wiki.eclipse.org/Evolving_Java-based_APIs
