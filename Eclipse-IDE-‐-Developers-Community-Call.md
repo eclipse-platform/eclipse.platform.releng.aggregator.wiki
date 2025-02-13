@@ -273,3 +273,16 @@ Meeting minutes
     - See also
       - https://github.com/eclipse-platform/eclipse.platform.releng.aggregator/wiki/Version-Numbering
       - https://wiki.eclipse.org/Evolving_Java-based_APIs
+
+- #### 13th February 2025
+  The following topics were discussed: 
+  - Discussion about the demo of 'Devlelocity' and if it would be useful for Eclipse platform
+    - Currently the target-platform is not considered when checking if a pom-less project has changed
+    - Major runtime is spend on tests and it's not clear how the reduced test-selection works and if that's a risk we want to take
+    - Maybe some dependency based logic could even be implemented in Tycho directly, but even then the risk of missing test-failures would increase.
+  - Mentioned improved test stability (first I-build since years with zero test-failures).
+  - Announcement that: Reworked High-DPI support on Windows is intended to become the default from the next release-cycle on (targeting 2025-06)
+  - Question about how to add 'information'-bar at the top of a 'generic'/LSP Editor like the Bread-crumb in the Java-Editor (in the context of CDT's new LSP-based Editor that's using `ExtensionBasedTextEditor`)
+  - Discussion about how to setup the environment to develop Eclipse and it's stability
+  - Discussion about automated fork configuration on git-repos
+  - Discussion about integration of bundles for advanced `SSLContext` configuration
