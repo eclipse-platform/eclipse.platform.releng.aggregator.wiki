@@ -286,3 +286,7 @@ Meeting minutes
   - Discussion about how to setup the environment to develop Eclipse and it's stability
   - Discussion about automated fork configuration on git-repos
   - Discussion about integration of bundles for advanced `SSLContext` configuration
+- #### 27th February 2025
+  The following topics were discussed: 
+  - Discussion about https://github.com/eclipse-platform/eclipse.platform.ui/pull/2812
+  - Demo by Ed about his work on notifications about newly released early support of ECJ for new/latest Java version (the P-build published as Marketplace entry when a new version of Java is released).
