@@ -290,3 +290,14 @@ Meeting minutes
   The following topics were discussed: 
   - Discussion about https://github.com/eclipse-platform/eclipse.platform.ui/pull/2812
   - Demo by Ed about his work on notifications about newly released early support of ECJ for new/latest Java version (the P-build published as Marketplace entry when a new version of Java is released).
+
+- #### 13th March 2025
+The following topics were discussed: 
+- Potential freezes because of deferred initialization tasks that speed up startup but may lead to waiting times later on
+- Edge now being default browser on Windows
+  - https://github.com/eclipse-platform/eclipse.platform.swt/issues/1466
+  - Some links to migration guide not working
+- Empty completion proposals in Java code when, e.g., using StringBuilder and separating multiple appends into multiple lines via "//"
+  - Proposal: create issue in jdt.ui
+- Duplicate outline view by copying it from other perspective via shared area
+  - Proposal: create issue in platform.ui
