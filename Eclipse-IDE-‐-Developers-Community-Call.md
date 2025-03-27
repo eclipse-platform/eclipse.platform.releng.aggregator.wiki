@@ -286,18 +286,32 @@ Meeting minutes
   - Discussion about how to setup the environment to develop Eclipse and it's stability
   - Discussion about automated fork configuration on git-repos
   - Discussion about integration of bundles for advanced `SSLContext` configuration
+
 - #### 27th February 2025
   The following topics were discussed: 
   - Discussion about https://github.com/eclipse-platform/eclipse.platform.ui/pull/2812
   - Demo by Ed about his work on notifications about newly released early support of ECJ for new/latest Java version (the P-build published as Marketplace entry when a new version of Java is released).
 
 - #### 13th March 2025
-The following topics were discussed: 
-- Potential freezes because of deferred initialization tasks that speed up startup but may lead to waiting times later on
-- Edge now being default browser on Windows
-  - https://github.com/eclipse-platform/eclipse.platform.swt/issues/1466
-  - Some links to migration guide not working
-- Empty completion proposals in Java code when, e.g., using StringBuilder and separating multiple appends into multiple lines via "//"
-  - Proposal: create issue in jdt.ui
-- Duplicate outline view by copying it from other perspective via shared area
-  - Proposal: create issue in platform.ui
+  The following topics were discussed: 
+  - Potential freezes because of deferred initialization tasks that speed up startup but may lead to waiting times later on
+  - Edge now being default browser on Windows
+    - https://github.com/eclipse-platform/eclipse.platform.swt/issues/1466
+    - Some links to migration guide not working
+  - Empty completion proposals in Java code when, e.g., using StringBuilder and separating multiple appends into multiple lines via "//"
+    - Proposal: create issue in jdt.ui
+  - Duplicate outline view by copying it from other perspective via shared area
+    - Proposal: create issue in platform.ui
+
+- #### 27th March 2025
+  The following topics were discussed: 
+
+  - Procedure for the new style-guide currently developed and new icon-theming:
+    - https://github.com/eclipse-platform/eclipse.platform.images/issues/117
+    - Where to store a new Style-Guide for icons? https://github.com/eclipse-platform/ui-best-practices
+    - Where to place new icons developed after this guide?<br>
+      Depends on the technical details of how the new icons are made available. Intention is to make it an optional addition for now.
+  - How a future icon theming could be implemented and how it should be developed
+  - Procedure to replace existing (raster graphic) icons with SVG?<br>
+    Consensus was to add SVG and 'deprecate' existing PNG/GIF/... icons for removal (and remove it after the usual two years).
+  - Intention to enable montor-specific scaling for Windows by default soon.
