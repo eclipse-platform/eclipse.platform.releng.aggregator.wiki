@@ -1,6 +1,5 @@
 This page provides instructions for building the Eclipse Platform using
-preferred technologies identified as part of the [CBI](CBI "wikilink")
-initiative.
+preferred technologies.
 
 ## Prerequisites
 
