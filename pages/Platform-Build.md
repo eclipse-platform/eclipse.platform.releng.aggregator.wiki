@@ -349,11 +349,3 @@ or symlink test.properties
 ` ln -s test.properties testing.properties`
 
 and re-run the tests.
-
-## Submitting for aggregator builds
-
-See [Platform-releng/Automated Platform
-Build\#Contributing_to_a_build](Platform-releng/Automated_Platform_Build#Contributing_to_a_build "wikilink")
-for the "how to" using the automatic processing done by the
-[Platform-releng/Automated Platform
-Build](Platform-releng/Automated_Platform_Build "wikilink").
