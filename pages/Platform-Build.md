@@ -9,12 +9,11 @@ initiative.
   -
     \~25GB is recommended.
 
-### Java 17 JVM
+### Java 21 JVM
 
-  - Java 17 JDK needs to be on PATH as the VM that "runs the build".
+  - Java 21 JDK needs to be on PATH as the VM that "runs the build".
   - Verify correct version of java is used
   - Set JAVA_HOME to point to your JDK
-  - Ensure your java is set to run in Server mode
 
 <!-- end list -->
 
@@ -24,14 +23,14 @@ initiative.
 depend on having an Oracle JVM.
 
     - It is highly recommended to have all JDKs, from
-CDC-1.0/Foundation-1.0 to Java 11, in a configured toolchains.xml file.
+Java 1.8 to Java 21, in a configured toolchains.xml file.
 See [Bug
 report](https://bugs.eclipse.org/bugs/show_bug.cgi?id=409790#c32) and
 [Mailing
 List](http://dev.eclipse.org/mhonarc/lists/cbi-dev/msg01025.html)) and
 see the Section below titled 'Using BREE Libs'.
 
-### Maven 3.6.3
+### Maven 3.9.9
 
   - Download from <http://maven.apache.org/download.html> or use your
     Linux distribution provided version (whether it works depends on the
@@ -216,7 +215,7 @@ on the mvn build command.
 
 ### Signing
 
-Signing is supported when built using build.eclipse.org and is disabled
+Signing is supported when built using ci.eclipse.org and is disabled
 by default.
 
   - Simply Run the build with **-Peclipse-sign** parameter.
