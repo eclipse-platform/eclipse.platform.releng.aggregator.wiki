@@ -305,7 +305,6 @@ Meeting minutes
 
 - #### 27th March 2025
   The following topics were discussed: 
-
   - Procedure for the new style-guide currently developed and new icon-theming:
     - https://github.com/eclipse-platform/eclipse.platform.images/issues/117
     - Where to store a new Style-Guide for icons? https://github.com/eclipse-platform/ui-best-practices
@@ -315,3 +314,22 @@ Meeting minutes
   - Procedure to replace existing (raster graphic) icons with SVG?<br>
     Consensus was to add SVG and 'deprecate' existing PNG/GIF/... icons for removal (and remove it after the usual two years).
   - Intention to enable montor-specific scaling for Windows by default soon.
+
+- #### 10th April 2025
+  The following topics were discussed: 
+  - Short discussion about the new folding Features
+  - Heads about serious problems after updating WebKit-GTK 2.48 on Linux
+    - https://github.com/eclipse-platform/eclipse.platform.swt/pull/1980
+  - New notifications about available Milestones for yours
+    - https://www.eclipse.org/setups/notification/milestone/
+    - Should also include guidance for bug-reports
+  - Discussion about how the work that was done with donations could be advertised better to increase donations
+    - Show features that were implemented
+    - Show the people supported (new contributors onboarded)
+    - Show new pages that were created
+  - Discussion about the recognicton of contributors could be improved
+    - At https://eclipseide.org/
+      - Possibility to publish articels/blog-posts about new features (from their creators)
+      - Mention new contributors in the release notes with a link to their GH-profile
+      - Show more that there is a dev-community
+    - Suggestion to show the graph of controbutors in the release notes like on JDK does it: https://blogs.oracle.com/java/post/the-arrival-of-java-24
