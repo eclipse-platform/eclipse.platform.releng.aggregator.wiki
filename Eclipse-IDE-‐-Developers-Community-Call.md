@@ -330,6 +330,8 @@ Meeting minutes
   - Discussion about the recognicton of contributors could be improved
     - At https://eclipseide.org/
       - Possibility to publish articels/blog-posts about new features (from their creators)
+        - https://gitlab.eclipse.org/eclipse-wg/ide-wg/community/-/issues/78
       - Mention new contributors in the release notes with a link to their GH-profile
+        - https://gitlab.eclipse.org/eclipse-wg/ide-wg/community/-/issues/77
       - Show more that there is a dev-community
     - Suggestion to show the graph of controbutors in the release notes like on JDK does it: https://blogs.oracle.com/java/post/the-arrival-of-java-24
