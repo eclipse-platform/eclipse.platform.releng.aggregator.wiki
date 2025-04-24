@@ -327,11 +327,34 @@ Meeting minutes
     - Show features that were implemented
     - Show the people supported (new contributors onboarded)
     - Show new pages that were created
-  - Discussion about the recognicton of contributors could be improved
+  - Discussion about the recognition of contributors could be improved
     - At https://eclipseide.org/
-      - Possibility to publish articels/blog-posts about new features (from their creators)
+      - Possibility to publish articles/blog-posts about new features (from their creators)
         - https://gitlab.eclipse.org/eclipse-wg/ide-wg/community/-/issues/78
       - Mention new contributors in the release notes with a link to their GH-profile
         - https://gitlab.eclipse.org/eclipse-wg/ide-wg/community/-/issues/77
       - Show more that there is a dev-community
-    - Suggestion to show the graph of controbutors in the release notes like on JDK does it: https://blogs.oracle.com/java/post/the-arrival-of-java-24
+    - Suggestion to show the graph of contributors in the release notes like on JDK does it: https://blogs.oracle.com/java/post/the-arrival-of-java-24
+
+- #### 24th April 2025
+  The following topics were discussed: 
+  - Discussion about how to handle the current infrastructure outage
+    - Rely on only GH-workflows, if we are confident about the change
+    - ECA: Accept for committers and known contributors (where we an be sure that they have a valid ECA)
+    - Better communication by the IT-team would have been appreciated 
+  - SVG support is integrated and migration of icons to svg is in progress
+    - Question is if 'source' SVG-images (and their PNG rendering result) should be kept in the https://github.com/eclipse-platform/eclipse.platform.images/ repository?
+    - Keeping requires sync/leads to duplication
+    - Removing would make it more difficult to keep images in sync that are used in multiple bundles (which is actually not the case, because they are already duplicated to reflect the project structure in the images repository)
+    --> Preference was to remove SVG-images (and rendered PNGS) from images-repo when they are added to their using project/bundle: Effectively moving the SVG-files from the images repository to the actual user.
+  - SWT: `DPIUtil-autoscale` usage is reduced for Linux fragment
+    - Request to test I-builds on Linux regularly
+  - Discussion about how to handle FreeBSD support request
+    - Agreement was to accept patches that help build, but don't provide binaries for it. In FreeBSD ecosystem it's common to build from scratch and providing binaries would be a lot of overhead.
+  - Show of ongoing experiments about client-side rendering of markdown website
+    - for N&N and project websites
+    - search-indexing maybe does not work as expected, but a quick search doesn't look too bad.
+  - Follow-up on discussion from last time to improve the recognition of contributors
+    - https://gitlab.eclipse.org/eclipse-wg/ide-wg/community/-/issues/77
+    - https://gitlab.eclipse.org/eclipse-wg/ide-wg/community/-/issues/78
+
