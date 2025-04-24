@@ -346,7 +346,7 @@ Meeting minutes
     - Question is if 'source' SVG-images (and their PNG rendering result) should be kept in the https://github.com/eclipse-platform/eclipse.platform.images/ repository?
     - Keeping requires sync/leads to duplication
     - Removing would make it more difficult to keep images in sync that are used in multiple bundles (which is actually not the case, because they are already duplicated to reflect the project structure in the images repository)
-    --> Preference was to remove SVG-images (and rendered PNGS) from images-repo when they are added to their using project/bundle: Effectively moving the SVG-files from the images repository to the actual user.
+    - --> Agreement was to remove SVG-images (and rendered PNGS) from images-repo when they are added to their using project/bundle: Effectively moving the SVG-files from the images repository to the actual user.
   - SWT: `DPIUtil-autoscale` usage is reduced for Linux fragment
     - Request to test I-builds on Linux regularly
   - Discussion about how to handle FreeBSD support request
