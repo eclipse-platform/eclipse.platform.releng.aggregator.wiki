@@ -337,7 +337,7 @@ Meeting minutes
     - Suggestion to show the graph of contributors in the release notes like on JDK does it: https://blogs.oracle.com/java/post/the-arrival-of-java-24
 
 - #### 24th April 2025
-  The following topics were discussed: 
+  The following topics were discussed:
   - Discussion about how to handle the current infrastructure outage
     - Rely on only GH-workflows, if we are confident about the change
     - ECA: Accept for committers and known contributors (where we an be sure that they have a valid ECA)
@@ -358,3 +358,21 @@ Meeting minutes
     - https://gitlab.eclipse.org/eclipse-wg/ide-wg/community/-/issues/77
     - https://gitlab.eclipse.org/eclipse-wg/ide-wg/community/-/issues/78
 
+- #### 8th May 2025
+  The following topics were discussed:
+  - Use of Github projects
+  - Question if the classic theme is still of interest?
+    - GEF wants to implement `CTabFolders` at more boarders(left/right)
+    - `CTabFolder` renderer is complex because of the Classic-Theme especially the round tabs
+    - Suggestion to rename the label classic-theme to indicate it's 'deprecated' and see interested parties step up to maintain it.
+    - Suggestion to also send mail to mailing-lists to raise awareness
+  - Question if there is a good reasons to publish examples to Maven Central? No -> won't be published in the future
+    - Remark that we currently also have one p2-repo for production and tests bundles
+  - More work on GTK4 support is intended with multiple developers being founded
+    - Intention to use GH projects to coordinate the work on GTK4 support
+    - Demo what it is capable of
+  - Suggestion to generate a weekly/monthly newsletter of noteworthy PRs to show that the community is active
+    - Similar to https://thisweek.gnome.org/
+  - M2 is on track now after the infrastructure outage
+  - Currently `eclipse-platform/parent/pom.xml` is lost for a few past releases
+    - Discussion about how to make it available in a more robust way
