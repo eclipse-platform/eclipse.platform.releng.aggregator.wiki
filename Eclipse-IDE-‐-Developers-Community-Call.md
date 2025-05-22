@@ -380,7 +380,7 @@ Meeting minutes
 - #### 22th May 2025
   The following topics were discussed:
   - Discussion about how to handle: https://github.com/eclipse-packaging/packages/issues/310
-    - Resolved by 
+    - Resolved by adding a negative requirement on the problematic version of the `Darkest Dark Theme` feature so that it cannot be installed with the upcoming Eclipse release. The provider says they are working on a fix for their next version.
     - Discussion if such problems could be avoided in the future? Conclusion was that there is not much room to restrict certain possibility as it would hinder the openness of the Eclipse platform.
   - Question about experience and exact migration-steps for the upcoming OSSRH sunset
     - So far no proven experience and exact steps to migrate.
