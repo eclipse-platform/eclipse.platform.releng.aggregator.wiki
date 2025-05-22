@@ -376,3 +376,25 @@ Meeting minutes
   - M2 is on track now after the infrastructure outage
   - Currently `eclipse-platform/parent/pom.xml` is lost for a few past releases
     - Discussion about how to make it available in a more robust way
+
+- #### 22th May 2025
+  The following topics were discussed:
+  - Discussion about how to handle: https://github.com/eclipse-packaging/packages/issues/310
+    - Resolved by 
+    - Discussion if such problems could be avoided in the future? Conclusion was that there is not much room to restrict certain possibility as it would hinder the openness of the Eclipse platform.
+  - Question about experience and exact migration-steps for the upcoming OSSRH sunset
+    - So far no proven experience and exact steps to migrate.
+    - Migration steps depend on the exact way to publish, i.e. if `gpg:sign-and-deploy-file` or the `nexus-staging-maven-plugin`
+      - The former hopefully just needs some URLs to be updated and the latter requires to migrate to the new `central-publishing-maven-plugin`
+  - Report that Eclipse is sometimes using the legacy theme
+  - Discussion about rounded `CTabs` rendering
+    - Recommendation to not use `CTabs` or any other 'C'-Control at all. Currently too much used to deprecate them.
+  - Discussion about the possibility to mention contributors in N&N entries
+    - https://github.com/eclipse-platform/www.eclipse.org-eclipse/pull/349
+    - Currently we usually have too few entries, so everything that encourages people to write more is good
+    - Everyone that contributed code should be considered for being mentioned as contributor.
+    If the list becomes too long it can be collapsed or no contributor could be mentioned at all for that item.
+    - Question: Links to which kind of profiles are allowed?
+    - Suggestion to show also the (GH-) profile image?
+    - Suggestion to add an option in the EF-PMI account to opt out on being mentioned in acknowledgements?
+   
