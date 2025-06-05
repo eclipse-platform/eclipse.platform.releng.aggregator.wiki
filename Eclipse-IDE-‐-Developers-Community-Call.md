@@ -406,4 +406,6 @@ Meeting minutes
   - Update about the work on extending `CTabFolder` capabilities
   - Report about the delivered and now used the possibility to mention contributors in N&N entries
     - Report about the ongoing work to improve the acknowledgements: https://github.com/eclipse-platform/www.eclipse.org-eclipse/pull/361
+  - Mentioning that there is a proposal for a new icon style guide
+    - https://github.com/eclipse-platform/ui-best-practices/pull/131
   - Miscellaneous minor discussions about past and recent topics
