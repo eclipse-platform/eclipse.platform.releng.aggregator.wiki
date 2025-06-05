@@ -401,11 +401,12 @@ Meeting minutes
 - #### 05th June 2025
   The following topics were discussed:
   - Update/Summary about the recent work to further automate the preparation work for a new development stream after a release.
-  - Update about the severe problem with the `Darkest Dark theme`: https://github.com/eclipse-packaging/packages/issues/310
+  - Update about the [severe problem with the `Darkest Dark theme`](https://github.com/eclipse-packaging/packages/issues/310) 
     - The issue is finally fixed for the upcoming 2025-06 release
   - Update about the work on extending `CTabFolder` capabilities
   - Report about the delivered and now used the possibility to mention contributors in N&N entries
-    - Report about the ongoing work to improve the acknowledgements: https://github.com/eclipse-platform/www.eclipse.org-eclipse/pull/361
-  - Mentioning that there is a proposal for a new icon style guide
-    - https://github.com/eclipse-platform/ui-best-practices/pull/131
+    - Report about the ongoing work to improve the acknowledgements:<br>
+      https://github.com/eclipse-platform/www.eclipse.org-eclipse/pull/361
+  - Mentioning that there is a proposal for a new icon style guide:<br>
+    https://github.com/eclipse-platform/ui-best-practices/pull/131
   - Miscellaneous minor discussions about past and recent topics
