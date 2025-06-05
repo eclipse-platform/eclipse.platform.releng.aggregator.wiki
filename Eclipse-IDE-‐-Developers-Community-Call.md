@@ -397,4 +397,13 @@ Meeting minutes
     - Question: Links to which kind of profiles are allowed?
     - Suggestion to show also the (GH-) profile image?
     - Suggestion to add an option in the EF-PMI account to opt out on being mentioned in acknowledgements?
-   
+
+- #### 05th June 2025
+  The following topics were discussed:
+  - Update/Summary about the recent work to further automate the preparation work for a new development stream after a release.
+  - Update about the severe problem with the `Darkest Dark theme`: https://github.com/eclipse-packaging/packages/issues/310
+    - The issue is finally fixed for the upcoming 2025-06 release
+  - Update about the work on extending `CTabFolder` capabilities
+  - Report about the delivered and now used the possibility to mention contributors in N&N entries
+    - Report about the ongoing work to improve the acknowledgements: https://github.com/eclipse-platform/www.eclipse.org-eclipse/pull/361
+  - Miscellaneous minor discussions about past and recent topics
