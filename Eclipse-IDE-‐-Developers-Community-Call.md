@@ -411,7 +411,7 @@ Meeting minutes
     https://github.com/eclipse-platform/ui-best-practices/pull/131
   - Miscellaneous minor discussions about past and recent topics
 
-- #### 05th June 2025
+- #### 19th June 2025
   The following topics were discussed:
   - Request to test the terminal support migrated from CDT to Eclipse-Platform
   - Chat about what can be replaced by Java-22's FFM API
