@@ -410,3 +410,19 @@ Meeting minutes
   - Mentioning that there is a proposal for a new icon style guide:<br>
     https://github.com/eclipse-platform/ui-best-practices/pull/131
   - Miscellaneous minor discussions about past and recent topics
+
+- #### 05th June 2025
+  The following topics were discussed:
+  - Request to test the terminal support migrated from CDT to Eclipse-Platform
+  - Chat about what can be replaced by Java-22's FFM API
+    - Branding of the Launcher will be difficult without own executables, but is very important for RCPs 
+  - Discussion about difference between I-build tests and verification tests executed with Maven
+    - Mainly the project 'shape' (in I-build tests packed as jars and in verification builds in exploded directory)
+  - Suggestion to get in touch with Dev-Rel team of Oracle and be more present at Java conference or the Java-release live-stream
+    - Eclipse IDE or Jakarata EE topics could be presented or ECJ as an alternative to JavaC
+    - Usage of JavaC in Eclipse-IDE could be presented too
+  - Discussion about if an overview/ a registry of commercial service providers around the IDE (training, bug-fixes or implementation of new features) would be useful for enterprises?
+    - https://marketplace.eclipse.org/category/markets/long-term-support
+  - Discussion about showing release-notes/New&Noteworthy entries more prominently on eclipseide.org
+    - Show random PRs on website: https://gitlab.eclipse.org/eclipse-wg/ide-wg/community/-/issues/78#note_3988070
+      - Discussion about how to select the PRs to be displayed (some are not interesting), but it should not only include new features but also bug-fixes etc.
