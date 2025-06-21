@@ -417,7 +417,7 @@ Meeting minutes
   - Chat about what can be replaced by Java-22's FFM API
     - Branding of the Launcher will be difficult without own executables, but is very important for RCPs 
   - Discussion about difference between I-build tests and verification tests executed with Maven
-    - Mainly the project 'shape' (in I-build tests packed as jars and in verification builds in exploded directory)
+    - Mainly the project 'shape' (in I-build test bundles are packed/zipped into jars, while in verification builds they are usually in a (not-zipped) directory structure directly on the file-system)
   - Suggestion to get in touch with Dev-Rel team of Oracle and be more present at Java conference or the Java-release live-stream
     - Eclipse IDE or Jakarata EE topics could be presented or ECJ as an alternative to JavaC
     - Usage of JavaC in Eclipse-IDE could be presented too
