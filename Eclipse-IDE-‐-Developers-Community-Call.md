@@ -426,3 +426,10 @@ Meeting minutes
   - Discussion about showing release-notes/New&Noteworthy entries more prominently on eclipseide.org
     - Show random PRs on website: https://gitlab.eclipse.org/eclipse-wg/ide-wg/community/-/issues/78#note_3988070
       - Discussion about how to select the PRs to be displayed (some are not interesting), but it should not only include new features but also bug-fixes etc.
+
+- #### 03rd July 2025
+  The following topics were discussed:
+  - Infrequent responses to issues and PRs in some projects
+  - Discussion about new API types to simplify work with launch configuration attributes
+    - https://github.com/eclipse-platform/eclipse.platform/pull/1669
+  - General discussion about compatibility of APIs and the JDK
