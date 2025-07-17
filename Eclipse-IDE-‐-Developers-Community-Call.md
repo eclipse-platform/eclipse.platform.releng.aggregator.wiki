@@ -433,3 +433,11 @@ Meeting minutes
   - Discussion about new API types to simplify work with launch configuration attributes
     - https://github.com/eclipse-platform/eclipse.platform/pull/1669
   - General discussion about compatibility of APIs and the JDK
+
+- #### 17rd July 2025
+  The following topics were discussed:
+  - For rendering tabs at the side in CTab folder
+    - discussion about the behavior of the tab horizontal tab-size if the editor shrinks horizontally
+    - discussion about the code architecture when implementing support for the two side-rendering cases (left and right) to avoid combinatory explosion. 
+  - Discussion about API rework of migrated 'Terminal view'
+  - Discussion about the idea of a basic AI Support Framework for Eclipse-Platform where AI/LLM vendors can easily (and with unified user experience) integrate with Eclipse.
