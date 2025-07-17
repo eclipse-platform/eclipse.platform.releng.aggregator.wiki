@@ -434,7 +434,7 @@ Meeting minutes
     - https://github.com/eclipse-platform/eclipse.platform/pull/1669
   - General discussion about compatibility of APIs and the JDK
 
-- #### 17rd July 2025
+- #### 17th July 2025
   The following topics were discussed:
   - For rendering tabs at the side in CTab folder
     - discussion about the behavior of the tab horizontal tab-size if the editor shrinks horizontally
