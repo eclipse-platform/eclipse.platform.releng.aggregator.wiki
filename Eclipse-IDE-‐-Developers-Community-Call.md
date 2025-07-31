@@ -441,3 +441,17 @@ Meeting minutes
     - discussion about the code architecture when implementing support for the two side-rendering cases (left and right) to avoid combinatory explosion. 
   - Discussion about API rework of migrated 'Terminal view'
   - Discussion about the idea of a basic AI Support Framework for Eclipse-Platform where AI/LLM vendors can easily (and with unified user experience) integrate with Eclipse.
+
+
+- #### 31th July 2025
+  The following topics were discussed:
+  - Status of the Terminal implementation migrated from CDT to Platform
+    - from Platform POV its done, CDT and Linux Tools are migrated
+    - PDT isn't migrated yet and not responsive about the migration
+      - for now workaround the problem that PDT still expects the old Terminal from CDT by providing the old Terminal impl too
+  - Discussion about a potential basic AI Framework for Eclipse
+    - Is probably best done in a separate project as cooperation with the providers of already existing integrations
+    - New Copilot integration will become part of the SimRel
+    - Question about pre-installation
+      - Instead Make it simple to install something new and advertise it (in a better Marketplace?)
+      - Discussion about who decides about the content/select and who maintenance the content over a long time of a new news framework
