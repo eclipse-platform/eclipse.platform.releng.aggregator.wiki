@@ -455,3 +455,16 @@ Meeting minutes
     - Question about pre-installation
       - Instead Make it simple to install something new and advertise it (in a better Marketplace?)
       - Discussion about who decides about the content/select and who maintenance the content over a long time of a new news framework
+
+- #### 14th August 2025
+  The following topics were discussed:
+  - Request to test with Java-25 EA
+  - Question if there is interest in supporting loading modular jars from jar (on the module-path)
+    - https://github.com/eclipse-jdt/eclipse.jdt.ui/issues/2424
+  - Question if potentially duplicated categories in the I-build composite are an issue for anybody:
+    - https://github.com/eclipse-platform/eclipse.platform.releng.aggregator/pull/3216
+  - Question about the state of Maven-4 support
+    - There is a strategy, but it needs founding to be worked out
+    - Running Maven-4 builds is already possible
+  - Discussion about a strategy to replace PHP at the Eclipse download page
+    - Need of every page should be questioned before it's migrated.
