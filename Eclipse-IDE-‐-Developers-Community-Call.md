@@ -1,4 +1,4 @@
-Upcoming and past meetings are listed in the [`Eclipse IDE Community` calendar](https://calendar.google.com/calendar/u/0/embed?src=c_cpu7j4g65ejc9q5uiq641f9k5c@group.calendar.google.com)
+Upcoming and past meetings are listed in the [`Eclipse IDE Community` calendar](https://calendar.google.com/calendar/u/0/embed?src=c_cpu7j4g65ejc9q5uiq641f9k5c@group.calendar.google.com) (also contains the Meeting links).
 
 
 ### Objective
@@ -468,3 +468,16 @@ Meeting minutes
     - Running Maven-4 builds is already possible
   - Discussion about a strategy to replace PHP at the Eclipse download page
     - Need of every page should be questioned before it's migrated.
+
+- #### 28th August 2025
+  The following topics were discussed:
+  - Discussion about https://github.com/eclipse-platform/eclipse.platform.ui/issues/2624
+    - Suggestion to create a draft PR to trigger more feedback 
+  - Discussion about RC2 state: Looks good so far
+  - Question about aligning the Eclipse release with Java release
+    - As discussed the last time:
+    - Too little time to test short before the release (as no access to the TCK before the release and the user-base is small)
+    - There might also some difficult legal issues.
+    - The current solution is actually not too difficult and not too much overhead and gives enough time to test sufficiently.
+  - Discussion about current Releng state
+    - Suggestion to drop RC-schedule and continue with the regular schedule of one build a day.
