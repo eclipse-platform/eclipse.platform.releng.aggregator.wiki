@@ -481,3 +481,13 @@ Meeting minutes
     - The current solution is actually not too difficult and not too much overhead and gives enough time to test sufficiently.
   - Discussion about current Releng state
     - Suggestion to drop RC-schedule and continue with the regular schedule of one build a day.
+
+- #### 11th September 2025
+  The following topics were discussed:
+  - State of Releng work
+    - Very late Respin for a RC2a showed that the RelEng infrastructure is in a good state  
+  - SBOM generation for the SimRel, P2 repositories and Eclipse products
+    - Report visualizer
+  - Reduce load on macosx-x86_64 build/test-machine
+    - https://github.com/eclipse-platform/eclipse.platform.releng.aggregator/issues/3315
+    - Suggestion to attempt to update both Mac machines to the latest MacOS version
