@@ -491,3 +491,13 @@ Meeting minutes
   - Reduce load on macosx-x86_64 build/test-machine
     - https://github.com/eclipse-platform/eclipse.platform.releng.aggregator/issues/3315
     - Suggestion to attempt to update both Mac machines to the latest MacOS version
+
+- #### 25th September 2025
+  The following topics were discussed:
+  - Announcement of the plan to work on a Skija based Canvas, which is also intended to be used with GEF.
+  - Discussion about SWT build pipeline and that the Doc should be improved to mention that binaries should not be pushed manually
+  - Discussion about moving the user-documentation bundles and possible general restructuring of git repositories
+    - Agreement was that it doesn't make much sense at the moment
+  - Short discussion about the use of Hugo for the Eclipse download page
+  - Question about how to add an tool-bar contribution left of search-bar item in an Eclipse RCP?
+	
