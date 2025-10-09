@@ -500,4 +500,11 @@ Meeting minutes
     - Agreement was that it doesn't make much sense at the moment
   - Short discussion about the use of Hugo for the Eclipse download page
   - Question about how to add an tool-bar contribution left of search-bar item in an Eclipse RCP?
-	
+
+- #### 25th September 2025
+  The following topics were discussed:
+  - Discussion about an upgrade path for the two mac machines to built SWT and Equinox binaries and to run I/Y-build integration tests
+    - Conclusion was to stay on Mac 14 on the x86_64 machine as lower reference and update the ARM machine to the latest macOS version to test that too
+    - In combination with a suitable value of `MACOSX_DEPLOYMENT_TARGET` this should allow us targeting older mac releases and making sure no APIs are used, that are not available in Mac 14.
+  - Discussion about the handling of available of Junit-6
+    - Missing version bounds for junit-5 imports/requirements are a problem, that should be fixed.
