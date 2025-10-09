@@ -501,7 +501,7 @@ Meeting minutes
   - Short discussion about the use of Hugo for the Eclipse download page
   - Question about how to add an tool-bar contribution left of search-bar item in an Eclipse RCP?
 
-- #### 25th September 2025
+- #### 09th October 2025
   The following topics were discussed:
   - Discussion about an upgrade path for the two mac machines to built SWT and Equinox binaries and to run I/Y-build integration tests
     - Conclusion was to stay on Mac 14 on the x86_64 machine as lower reference and update the ARM machine to the latest macOS version to test that too
