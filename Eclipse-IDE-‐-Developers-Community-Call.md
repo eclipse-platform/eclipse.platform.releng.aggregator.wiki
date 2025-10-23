@@ -508,3 +508,19 @@ Meeting minutes
     - In combination with a suitable value of `MACOSX_DEPLOYMENT_TARGET` this should allow us targeting older mac releases and making sure no APIs are used, that are not available in Mac 14.
   - Discussion about the handling of available of Junit-6
     - Missing version bounds for junit-5 imports/requirements are a problem, that should be fixed.
+- #### 09th October 2025
+  The following topics were discussed:
+  - A potential future GC based on Skia:
+  https://github.com/eclipse-platform/eclipse.platform.swt/issues/2616
+    - General introduction
+    - Discussion about the bindings predefined vs. FFM
+    - How to configure Skia? System-properties vs. java method calls
+    - Broswer-Integration should be an example/template
+    - Discussion about the activation/integration
+    - Discussion about the general extensibility of GC/Canvas
+  - General questions:
+    - Where to ask questions about specific issues
+    - How to compare images that look similar but are built from different sources and therefore have different internal representations 
+  - Call for testing GTK4 changes
+  - Evolution of m2e in the context of the upcoming Maven-4 release:
+  https://github.com/eclipse-m2e/m2e-core/discussions/2065
