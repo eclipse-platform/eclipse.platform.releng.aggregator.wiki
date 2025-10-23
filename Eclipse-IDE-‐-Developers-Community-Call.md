@@ -508,7 +508,8 @@ Meeting minutes
     - In combination with a suitable value of `MACOSX_DEPLOYMENT_TARGET` this should allow us targeting older mac releases and making sure no APIs are used, that are not available in Mac 14.
   - Discussion about the handling of available of Junit-6
     - Missing version bounds for junit-5 imports/requirements are a problem, that should be fixed.
-- #### 09th October 2025
+
+- #### 23th October 2025
   The following topics were discussed:
   - A potential future GC based on Skia:
   https://github.com/eclipse-platform/eclipse.platform.swt/issues/2616
