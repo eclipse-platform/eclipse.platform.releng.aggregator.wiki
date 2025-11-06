@@ -525,3 +525,10 @@ Meeting minutes
   - Call for testing GTK4 changes
   - Evolution of m2e in the context of the upcoming Maven-4 release:
   https://github.com/eclipse-m2e/m2e-core/discussions/2065
+
+- #### 06th November 2025
+  The following topics were discussed:
+  - State of the migration of the macOS test/build-machines in the RelEng Jenkins
+    - Preparation in progress, but final migration should happen after the release
+  - Discussion about the state of the support and handling of JUnit-6 and the encountered problems
+  - Discussion about the state of the RelEng Jenkins instance and its resource consumption respectively missing possible to debug it.
