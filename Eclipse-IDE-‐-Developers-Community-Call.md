@@ -532,3 +532,12 @@ Meeting minutes
     - Preparation in progress, but final migration should happen after the release
   - Discussion about the state of the support and handling of JUnit-6 and the encountered problems
   - Discussion about the state of the RelEng Jenkins instance and its resource consumption respectively missing possible to debug it.
+
+- #### 20th November 2025
+  The following topics were discussed:
+  - Organizational questions about the Eclipse-IDE community meetup next week
+  - Discussion about the curretn state of JavaC support for JDT in the scope of JDT-LS and the proposal to move it into a separate JDT sub-project:
+   - https://github.com/eclipse-jdtls/eclipse-jdt-core-incubator/discussions/1881
+  - Discussion about introducing annotations for SWT style bits
+    - Allows processing by tools that otherwise would have to re-implement the support matrix on their own
+  - Report about the progress and detailed plan for migrating the build drops websites off PHP
