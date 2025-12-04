@@ -541,3 +541,16 @@ Meeting minutes
   - Discussion about introducing annotations for SWT style bits
     - Allows processing by tools that otherwise would have to re-implement the support matrix on their own
   - Report about the progress and detailed plan for migrating the build drops websites off PHP
+- #### 03rd December 2025
+  The following topics were discussed:
+  - Question about UI issues of Eclipse on latest Debian-testing with Wayland
+  - Questions about how to clean-up garbage jars in a PDE-TP bundle-pool?
+    - `Plug-in Development` preference page has a `Clean` bundle pool button.
+  - Question if anybody knows how the accessibility tools work under Linux should work and could be activated? Nobody did.
+  - Discussion about instability/unavailability of native builder machine
+  - Heads-up about missing JDKs from Temurin for Java-25 on Windows on ARM.
+  - Current state of activity for a new `Dual-Tone` Icon Pack and an dynamic exchange mechanism
+    - https://github.com/eclipse-platform/ui-best-practices/issues?q=is%3Aissue%20state%3Aopen%20Dual-Tone-Icon-Pack
+  - Discussion about ideas for reworking the splashscreen handling and it's possible difficulties with the intention to reduce native code
+  - Demo of current state of 'Eclipse builds' website migration off PHP and the new 'Eclipse Knowledge Base' website with migrated existing articles
+	
