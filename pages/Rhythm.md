@@ -16,11 +16,11 @@ they differ from the general advice here.
 
 ## Days
 
-Each day at 6PM EST/EDT is the nightly integration build. These builds
+Each day at 23:00 UTC runs the nightly integration build. These builds
 run against the HEAD revision in the master branch of the Git
 repository, so whatever is in the repository at the time the build
-checkout occurs is what gets built and tested. Releasing code between
-6-7PM is generally a bad idea because you may be caught in the middle of
+checkout occurs is what gets built and tested. Releasing code at that time
+is generally a bad idea because you may be caught in the middle of
 the checkout and cause compile errors in the build. Any deviations from
 the regular nightly build schedule can be found on the releng [build
 schedule](http://www.eclipse.org/eclipse/platform-releng/buildSchedule.html).
