@@ -7,6 +7,11 @@ This call is dedicated to the development of the core of Eclipse itself, mainly 
 If specific issues or changes are discussed, the exchanged arguments should be summarized in the corresponding issues or Pull-Requests and if decisions are made they should be justified. Of course others not participating in the call should still have the same chance to influence a decision.
 
 ### Meeting minutes
+
+While the recording of meeting minutes has been suspended until further notice, the Developers Community Call continues as usual.
+Check the calendar for scheduled meetings or the mailing lists for reminders.
+
+
 - #### 13th June 2024
   The following topics were discussed
     - General discussion about 'Corporate Capture' of Eclipse and how it affects the innovation at Eclipse in general 
